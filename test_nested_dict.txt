@@ -1,0 +1,8 @@
+let INNER = [
+    X => 10,
+    Y => 20
+];
+let OUTER = [
+    Position => $INNER$,
+    Name => ({ 65, 66, 67 })
+];

@@ -1,0 +1,13 @@
+let PORT = 8080;
+let HOST = ({ 192, 168, 1, 100 });
+let DATABASE = [
+    Name => ({ 109, 121, 100, 98 }),
+    Port => 5432,
+    Timeout => 30
+];
+let SERVER = [
+    Port => $PORT$,
+    Host => $HOST$,
+    MaxConnections => 100,
+    Database => $DATABASE$
+];
